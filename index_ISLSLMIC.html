@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Letter — Pending ISLS Board Vote on LMIC Scholar Funding</title>
+  <meta name="description" content="An open letter from the learning sciences community urging the ISLS board not to eliminate funding for scholars from low- and middle-income countries while board members continue to receive generous support to attend the conference.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #FAFAF8;
+      --text: #1A1918;
+      --muted: #6B6864;
+      --accent: #B91C1C;
+      --accent-pale: #FEF2F2;
+      --border: #E5E2DA;
+      --mono: 'IBM Plex Mono', monospace;
+      --serif: 'Lora', Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131211;
+        --text: #F0EDE6;
+        --muted: #958F88;
+        --border: #2E2C29;
+        --accent-pale: #2A1010;
+      }
+      .stat-card { background: #1C1A18; }
+      .cta-box p { color: #AAA49D !important; }
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--serif);
+      font-size: 18px;
+      line-height: 1.75;
+      padding: 0 1.5rem;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4rem 0 6rem;
+    }
+
+    /* ── Doc header ── */
+    .doc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 2rem;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    .doc-ref { text-align: right; }
+
+    .red-rule {
+      border: none;
+      border-top: 2px solid var(--accent);
+      margin: 0 0 2rem;
+    }
+
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(1.75rem, 4vw, 2.6rem);
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.5rem;
+      color: var(--text);
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-bottom: 3rem;
+      line-height: 1.7;
+      border-bottom: 0.5px solid var(--border);
+      padding-bottom: 3rem;
+    }
+
+    /* ── Sections ── */
+    .section { margin: 3.5rem 0; }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+    .section-divider::before {
+      content: '';
+      flex: 1;
+      border-top: 0.5px solid var(--border);
+    }
+    .section-label {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    p { margin-bottom: 1.2em; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── Pull quote ── */
+    .pull-quote {
+      border-left: 3px solid var(--accent);
+      margin: 2rem 0;
+      padding: 0.75rem 1.5rem;
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--text);
+      background: var(--accent-pale);
+    }
+
+    /* ── Stat cards ── */
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    .stat-card {
+      background: white;
+      border: 0.5px solid var(--border);
+      padding: 1.25rem 1rem;
+      text-align: center;
+    }
+    .stat-num {
+      font-family: var(--mono);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: block;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .stat-label {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    /* ── Demands list ── */
+    .demands { list-style: none; padding: 0; margin: 1.5rem 0; }
+    .demands li {
+      display: flex;
+      gap: 1.25rem;
+      align-items: flex-start;
+      padding: 1.1rem 0;
+      border-bottom: 0.5px solid var(--border);
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+    .demands li:first-child { border-top: 0.5px solid var(--border); }
+    .demand-num {
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      padding-top: 0.25rem;
+      min-width: 2rem;
+    }
+
+    /* ── CTA box ── */
+    .cta-box {
+      background: var(--text);
+      color: var(--bg);
+      padding: 2.5rem;
+      margin: 2rem 0;
+    }
+    .cta-box h2 {
+      color: var(--bg);
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+    }
+    .cta-box p {
+      color: #A09990;
+      font-size: 0.95rem;
+      margin-bottom: 1.75rem;
+      font-family: var(--serif);
+    }
+    .cta-link {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--bg);
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 0.75rem 1.75rem;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .cta-link:hover { background: rgba(255,255,255,0.1); }
+
+    /* ── Updates section ── */
+    .update-item {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 1.5rem;
+      padding: 1.25rem 0;
+      border-bottom: 0.5px solid var(--border);
+      align-items: start;
+    }
+    .update-item:first-child { border-top: 0.5px solid var(--border); }
+    .update-date {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+      padding-top: 0.15rem;
+    }
+    .update-text { font-size: 0.95rem; line-height: 1.65; }
+
+    /* ── Footer ── */
+    footer {
+      margin-top: 5rem;
+      padding-top: 2rem;
+      border-top: 2px solid var(--accent);
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 600px) {
+      body { font-size: 16px; }
+      .doc-header { flex-direction: column; gap: 0.5rem; }
+      .doc-ref { text-align: left; }
+      .stat-row { grid-template-columns: 1fr; }
+      .cta-box { padding: 1.75rem; }
+      .update-item { grid-template-columns: 1fr; gap: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- Document header -->
+    <header class="doc-header">
+      <div>
+        <div>Open Letter · Pending ISLS Board Vote</div>
+        <div style="margin-top:4px">Community Response · 2026</div>
+      </div>
+      <div class="doc-ref">
+        <div>Ref. ISLS–2026–LMIC–01</div>
+        <div style="margin-top:4px">Published anonymously</div>
+      </div>
+    </header>
+
+    <hr class="red-rule">
+
+    <p class="eyebrow">Open Letter to the ISLS Community</p>
+
+    <h1>The ISLS Board May Vote This Weekend to End Financial Support for LMIC Scholars. This Would Be a Betrayal.</h1>
+
+    <p class="lead">
+      This weekend, the board of the International Society of the Learning Sciences is expected to vote on whether to eliminate the funding mechanisms that have allowed researchers from Low- and Middle-Income Countries to attend our conference and participate in our community. At the same time, board members continue to receive generous support to attend the very same conference. We refuse to stay silent about what such a decision would reveal — about whose presence is protected, whose participation is treated as optional, and what this would mean for the entire field.
+    </p>
+
+
+    <!-- § 01 What happened -->
+    <div class="section">
+      <div class="section-divider">
+        <span class="section-label">§01 — What Happened</span>
+      </div>
+      <h2>A Decision Being Considered Behind Closed Doors</h2>
+      <p>
+        The ISLS board is expected to vote this weekend on whether to discontinue the scholarship and fee-waiver programs that have long enabled researchers from low- and middle-income countries to attend the annual ISLS conference and participate meaningfully in the society's activities. This has not been preceded by public consultation or community-wide deliberation. If approved, it would be a unilateral institutional decision with sweeping consequences for global equity in our field — made by a governing body whose own members receive generous funding to attend the conference.
+      </p>
+      <p>
+        The funding in question covers conference registration fees, travel grants, and in some cases membership costs — costs that are prohibitive for researchers in LMICs, where institutional salaries and research budgets are a fraction of what high-income-country peers receive. The contrast is stark: the society can find resources to support board members' conference attendance, yet may withdraw support from scholars for whom that support often determines whether attendance is possible at all. Without this support, LMIC scholars would face effective exclusion from the most important venue for publishing, networking, and advancing their work in the learning sciences.
+      </p>
+      <div class="pull-quote">
+        "Access to our community should not depend on the country where you were born, the currency in which you are paid, or whether you hold a seat on the board."
+      </div>
+      <p>
+        The pending vote has not been announced proactively. Community members have learned about it through informal channels. There has been no public statement, no explanation of the rationale, and no invitation for dialogue before the vote. That silence is itself a message about who the board believes this society is for.
+      </p>
+    </div>
+
+
+    <!-- § 02 Who is affected -->
+    <div class="section">
+      <div class="section-divider">
+        <span class="section-label">§02 — Who Is Affected</span>
+      </div>
+      <h2>The Researchers Who Have the Most to Contribute</h2>
+      <p>
+        The learning sciences, at their core, study how people learn — and learning happens everywhere. The most pressing and understudied educational challenges are concentrated in LMICs: under-resourced classrooms, teacher shortages, multilingual learning environments, informal education systems, and deep inequities in access to technology. The researchers embedded in these contexts are indispensable to any field that claims to care about learning at scale.
+      </p>
+
+      <div class="stat-row">
+        <div class="stat-card">
+          <span class="stat-num">84%</span>
+          <span class="stat-label">of the world's learners live in LMICs</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">&lt;15%</span>
+          <span class="stat-label">of recent ISLS presenters from LMIC institutions</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">$0</span>
+          <span class="stat-label">in LMIC support if this vote passes</span>
+        </div>
+      </div>
+
+      <p>
+        LMIC scholars bring perspectives that cannot be transplanted: on multilingual and multimodal learning, on post-colonial critiques of educational technology, on pedagogy under resource constraints, on community-based and Indigenous learning systems. When they are absent from ISLS, we all lose — not just those individual researchers.
+      </p>
+      <p>
+        Many LMIC scholars who have benefited from past ISLS funding have gone on to build thriving research programs, train new generations of learning scientists, and shape educational policy in their home countries. Cutting the pipeline now should not be framed as fiscal necessity while generous conference support remains available to board members. It would destroy years of relationship-building and community investment, and it would tell a generation of emerging researchers that this society was never truly theirs.
+      </p>
+    </div>
+
+
+    <!-- § 03 Our demands -->
+    <div class="section">
+      <div class="section-divider">
+        <span class="section-label">§03 — Our Demands</span>
+      </div>
+      <h2>What the Board Must Do</h2>
+      <ul class="demands">
+        <li>
+          <span class="demand-num">D1</span>
+          <span><strong>Reject the proposal</strong> to eliminate LMIC scholar funding. No policy change of this magnitude should even be voted on without prior community consultation and a transparent process.</span>
+        </li>
+        <li>
+          <span class="demand-num">D2</span>
+          <span><strong>Publish full transparency</strong> before and after the vote: the proposal under consideration, the rationale, the projected savings, who voted, the outcome, and how the proposal was weighed against existing funding for board members' conference attendance. The community deserves to understand the reasoning behind any decision that would directly harm its members.</span>
+        </li>
+        <li>
+          <span class="demand-num">D3</span>
+          <span><strong>Establish a permanent LMIC equity fund</strong> with protected budget lines that cannot be quietly eliminated — and governed with meaningful input from LMIC community members themselves.</span>
+        </li>
+        <li>
+          <span class="demand-num">D4</span>
+          <span><strong>Structurally represent LMIC scholars</strong> on the ISLS board, program committees, and governance bodies — not as tokens, but as equals with real decision-making power.</span>
+        </li>
+        <li>
+          <span class="demand-num">D5</span>
+          <span><strong>Issue a formal apology</strong> to LMIC community members whose access is being placed at risk without warning, dialogue, or apparent consideration of the harm that would be caused.</span>
+        </li>
+      </ul>
+    </div>
+
+
+    <!-- § 04 Updates -->
+    <div class="section">
+      <div class="section-divider">
+        <span class="section-label">§04 — Updates</span>
+      </div>
+      <h2>Timeline of Events</h2>
+
+      <div class="update-item">
+        <span class="update-date">2026</span>
+        <p class="update-text">ISLS board is expected to vote this weekend on whether to end funding programs for LMIC scholars, despite board members receiving generous support to attend the conference. No community-wide consultation has preceded the vote.</p>
+      </div>
+      <div class="update-item">
+        <span class="update-date">Update 1</span>
+        <p class="update-text">Community members learn of the pending vote through informal channels. No official statement has been published by the society as of the publication of this letter.</p>
+      </div>
+      <div class="update-item">
+        <span class="update-date">This letter</span>
+        <p class="update-text">Published anonymously by members of the ISLS community who believe this vote must not proceed unchallenged. We will update this page as events develop.</p>
+      </div>
+
+    </div>
+
+
+    <!-- § 05 Sign -->
+    <div class="section">
+      <div class="section-divider">
+        <span class="section-label">§05 — Add Your Voice</span>
+      </div>
+      <div class="cta-box">
+        <h2>Sign this open letter</h2>
+        <p>
+          This letter is open to all members of the learning sciences community: researchers, practitioners, graduate students, and supporters worldwide. Signing is anonymous by default — you may add your institutional affiliation only if you choose to.
+        </p>
+        <!-- Replace the href below with your anonymous form link (e.g. a Framaforms or Tally link) -->
+        <a href="[INSERT FORM LINK HERE]" class="cta-link">→ Add your name</a>
+      </div>
+      <p style="font-size:0.9rem; color:var(--muted); margin-top:1.5rem; font-family:var(--serif);">
+        You can also share this letter directly — amplification matters. If you are an ISLS member, consider raising this at the next community meeting or through official comment channels. If you represent an institution or another academic society willing to sign on collectively, <a href="mailto:[CONTACT EMAIL]" style="color:var(--accent);">contact us</a>.
+      </p>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+      <span>Published anonymously · Learning Sciences Community · 2026</span>
+      <span>This letter does not represent any single institution</span>
+    </footer>
+
+  </div>
+</body>
+</html>
